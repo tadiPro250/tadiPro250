@@ -24,25 +24,11 @@ I'm a **B.Tech Mechatronics** student at **SRM Institute of Science and Technolo
 
 ## 🧰 Tech stack
 
-**Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=py,swift,kotlin,ts,js,cpp,c,dart,html,css&perline=10" alt="Languages"/>
+<p align="center">
+  <img src="assets/skills-globe.svg" width="420" alt="Tech stack globe: Python, Swift, Kotlin, TypeScript, JavaScript, C++, C, Dart, HTML, CSS, Next.js, React, Node.js, Tailwind, Flutter, Android Studio, Apple, Supabase, Vercel, Raspberry Pi, Arduino, Linux, Unity, OpenCV, Git, GitHub, VS Code"/>
 </p>
 
-**Apps & web**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,tailwind,flutter,androidstudio,apple,supabase,vercel&perline=10" alt="Apps and web"/>
-</p>
-
-**Hardware, CAD & tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=raspberrypi,arduino,linux,unity,opencv,git,github,vscode&perline=10" alt="Hardware and tools"/>
-</p>
-
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/NVIDIA%20Jetson-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="NVIDIA Jetson"/>
   <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32"/>
   <img src="https://img.shields.io/badge/STM32%20%2F%20Teensy-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32 / Teensy"/>
