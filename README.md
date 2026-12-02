@@ -77,12 +77,6 @@ I'm a **B.Tech Mechatronics** student at **SRM Institute of Science and Technolo
   </tr>
 </table>
 
-### On the workbench
-
-| Project | What it is |
-|---|---|
-| **WLB-1 wheel-legged biped** | Five-bar legs on CubeMars AK70-10 hips and AK60-6 wheel hubs, Jetson AGX Orin + Teensy 4.1 over CAN. Fusion CAD, FEA and MuJoCo sim all driven from one parameter file. |
-
 ## GitHub stats
 
 <p align="center">
