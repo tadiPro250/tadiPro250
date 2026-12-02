@@ -13,16 +13,16 @@
   <img src="https://komarev.com/ghpvc/?username=tadiPro250&style=for-the-badge&color=58a6ff&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
 
-## 👋 About me
+## About me
 
 I'm a **B.Tech Mechatronics** student at **SRM Institute of Science and Technology** who likes owning the whole stack of a thing: the CAD, the stress check, the simulation, the firmware, and the app you hold in your hand to control it.
 
-- 🤖 Right now: designing **WLB-1**, a wheel-legged biped (five-bar legs, CubeMars actuators, Jetson AGX Orin brain, MuJoCo sim)
-- 🛠️ Ship things across **Python, Swift, Kotlin and TypeScript**, from Jetson Nanos and ESP32s up to macOS and Android apps
-- 🖨️ Design and 3D-print my own enclosures, docks and mechanisms in Fusion
-- 🧠 Lots of AI-assisted tooling: agents, MCP servers and dashboards around developer workflows
+- Right now: designing **WLB-1**, a wheel-legged biped (five-bar legs, CubeMars actuators, Jetson AGX Orin brain, MuJoCo sim)
+- Ship things across **Python, Swift, Kotlin and TypeScript**, from Jetson Nanos and ESP32s up to macOS and Android apps
+- Design and 3D-print my own enclosures, docks and mechanisms in Fusion
+- Lots of AI-assisted tooling: agents, MCP servers and dashboards around developer workflows
 
-## 🧰 Tech stack
+## Tech stack
 
 <p align="center">
   <img src="assets/skills-globe.svg" width="420" alt="Tech stack globe: Python, Swift, Kotlin, TypeScript, JavaScript, C++, C, Dart, HTML, CSS, Next.js, React, Node.js, Tailwind, Flutter, Android Studio, Apple, Supabase, Vercel, Raspberry Pi, Arduino, Linux, Unity, OpenCV, Git, GitHub, VS Code"/>
@@ -40,12 +40,12 @@ I'm a **B.Tech Mechatronics** student at **SRM Institute of Science and Technolo
   <img src="https://img.shields.io/badge/WLED-0C0C0C?style=flat-square&logoColor=white" alt="WLED"/>
 </p>
 
-## 🚀 Featured projects
+## Featured projects
 
 <table>
   <tr>
     <td colspan="3" valign="top">
-      <h3>🏷️ LabelProof · Smart India Hackathon (SIH26034)</h3>
+      <h3>LabelProof · Smart India Hackathon (SIH26034)</h3>
       Evidence-first <b>Legal Metrology label compliance</b>: a photo of a packaged product becomes a <b>PASS / FAIL / REVIEW</b> verdict, with the exact rule from the Legal Metrology (Packaged Commodities) Rules, 2011 cited and the pixels that prove it. It abstains rather than guessing.<br/>
       <sub>Six-person team · I own the <b>legal rules engine</b>: rule packs, validators, applicability and the field vocabulary that turns statute into machine-checkable decisions. Private repo.</sub><br/><br/>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
@@ -57,20 +57,20 @@ I'm a **B.Tech Mechatronics** student at **SRM Institute of Science and Technolo
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/tadiPro250/agentline">📞 AgentLine</a></h3>
+      <h3><a href="https://github.com/tadiPro250/agentline">AgentLine</a></h3>
       A private phone line between you and your AI coding agent: Claude Code, Codex, Gemini CLI, Antigravity. Call it from anywhere; it calls you back.<br/><br/>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
       <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/>
       <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white"/>
     </td>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/tadiPro250/notchdeck">🎛️ NotchDeck</a></h3>
+      <h3><a href="https://github.com/tadiPro250/notchdeck">NotchDeck</a></h3>
       Mission control for the MacBook notch: now playing with synced lyrics, widgets, a desktop dog, a vinyl lock screen, HUDs, tray and clipboard.<br/><br/>
       <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white"/>
       <img src="https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white"/>
     </td>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/tadiPro250/gh-pulse">📊 gh-pulse</a></h3>
+      <h3><a href="https://github.com/tadiPro250/gh-pulse">gh-pulse</a></h3>
       An interactive terminal dashboard for everything on GitHub that's waiting on you, with bring-your-own AI and coding agents.<br/><br/>
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
       <img src="https://img.shields.io/badge/CLI-24292f?style=flat-square&logo=gnubash&logoColor=white"/>
@@ -78,13 +78,13 @@ I'm a **B.Tech Mechatronics** student at **SRM Institute of Science and Technolo
   </tr>
 </table>
 
-### 🔧 On the workbench
+### On the workbench
 
 | Project | What it is |
 |---|---|
 | **WLB-1 wheel-legged biped** | Five-bar legs on CubeMars AK70-10 hips and AK60-6 wheel hubs, Jetson AGX Orin + Teensy 4.1 over CAN. Fusion CAD, FEA and MuJoCo sim all driven from one parameter file. |
 
-## 📈 GitHub stats
+## GitHub stats
 
 <p align="center">
   <picture>
@@ -106,7 +106,7 @@ I'm a **B.Tech Mechatronics** student at **SRM Institute of Science and Technolo
 
 <sub align="center">Stats cards refresh daily via GitHub Actions (<code>scripts/stats.mjs</code>); the snake redraws every 12 hours.</sub>
 
-## 🤝 Get in touch
+## Get in touch
 
 Open to robotics, embedded and app-dev collaborations, internships and hackathons. The quickest way to reach me is through my [portfolio](https://premprateek.vercel.app).
 
