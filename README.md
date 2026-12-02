@@ -10,7 +10,6 @@
 <p align="center">
   <a href="https://premprateek.vercel.app"><img src="https://img.shields.io/badge/Portfolio-premprateek.vercel.app-1f6feb?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/prateek-pptx/"><img src="https://img.shields.io/badge/LinkedIn-prateek--pptx-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://github.com/tadiPro250?tab=repositories"><img src="https://img.shields.io/badge/Repos-browse-24292f?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
 </p>
 
 ## About me
