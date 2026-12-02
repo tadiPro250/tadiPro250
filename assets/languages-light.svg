@@ -3,7 +3,7 @@
 <text x="22" y="34" font-size="16" font-weight="600" fill="#0969da">Most used languages</text>
 <clipPath id="c"><rect x="22" y="50" width="396" height="10" rx="5"/></clipPath>
 <rect x="22" y="50" width="396" height="10" rx="5" fill="#eaeef2"/>
-<g clip-path="url(#c)"><rect x="22.00" y="50" width="138.74" height="10" fill="#F05138"/><rect x="160.74" y="50" width="111.76" height="10" fill="#3572A5"/><rect x="272.50" y="50" width="70.20" height="10" fill="#3178c6"/><rect x="342.70" y="50" width="47.18" height="10" fill="#f1e05a"/><rect x="389.88" y="50" width="21.50" height="10" fill="#A97BFF"/><rect x="411.38" y="50" width="4.49" height="10" fill="#e34c26"/><rect x="415.87" y="50" width="1.71" height="10" fill="#663399"/><rect x="417.58" y="50" width="1.00" height="10" fill="#f34b7d"/></g>
+<g clip-path="url(#c)"><rect x="22.00" y="50" width="138.43" height="10" fill="#F05138"/><rect x="160.43" y="50" width="111.50" height="10" fill="#3572A5"/><rect x="271.93" y="50" width="70.04" height="10" fill="#3178c6"/><rect x="341.96" y="50" width="47.98" height="10" fill="#f1e05a"/><rect x="389.95" y="50" width="21.45" height="10" fill="#A97BFF"/><rect x="411.39" y="50" width="4.48" height="10" fill="#e34c26"/><rect x="415.88" y="50" width="1.70" height="10" fill="#663399"/><rect x="417.58" y="50" width="1.00" height="10" fill="#f34b7d"/></g>
 <circle cx="27" cy="88" r="5" fill="#F05138"/>
 <text x="38" y="92" font-size="12" fill="#1f2328">Swift <tspan fill="#656d76">35.0%</tspan></text>
 <circle cx="237" cy="88" r="5" fill="#3572A5"/>
@@ -11,7 +11,7 @@
 <circle cx="27" cy="114" r="5" fill="#3178c6"/>
 <text x="38" y="118" font-size="12" fill="#1f2328">TypeScript <tspan fill="#656d76">17.7%</tspan></text>
 <circle cx="237" cy="114" r="5" fill="#f1e05a"/>
-<text x="248" y="118" font-size="12" fill="#1f2328">JavaScript <tspan fill="#656d76">11.9%</tspan></text>
+<text x="248" y="118" font-size="12" fill="#1f2328">JavaScript <tspan fill="#656d76">12.1%</tspan></text>
 <circle cx="27" cy="140" r="5" fill="#A97BFF"/>
 <text x="38" y="144" font-size="12" fill="#1f2328">Kotlin <tspan fill="#656d76">5.4%</tspan></text>
 <circle cx="237" cy="140" r="5" fill="#e34c26"/>
