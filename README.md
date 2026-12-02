@@ -85,9 +85,6 @@ I'm a **B.Tech Mechatronics** student at **SRM Institute of Science and Technolo
 | Project | What it is |
 |---|---|
 | **WLB-1 wheel-legged biped** | Five-bar legs on CubeMars AK70-10 hips and AK60-6 wheel hubs, Jetson AGX Orin + Teensy 4.1 over CAN. Fusion CAD, FEA and MuJoCo sim all driven from one parameter file. |
-| **RoboRush QR Quest bot** | Autonomous line follower on a Raspberry Pi 5: 4-core multiprocess pipeline, 8-channel analog IR, quadrature encoders and QR-triggered actions. |
-| **F1 logo lamp** | RGB LED lamp with a TBD62783 driver and WLED team-colour presets. |
-| **SnapBudget** | iOS budgeting app in Swift. |
 
 ## 📈 GitHub stats
 
