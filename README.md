@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://premprateek.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=Building+a+wheel-legged+biped+robot;macOS+notch+apps+in+Swift;A+phone+line+to+your+AI+coding+agent;CAD+%E2%86%92+FEA+%E2%86%92+sim+%E2%86%92+firmware+%E2%86%92+app" alt="What I'm building"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=macOS+notch+apps+in+Swift;A+phone+line+to+your+AI+coding+agent;CAD+%E2%86%92+FEA+%E2%86%92+sim+%E2%86%92+firmware+%E2%86%92+app" alt="What I'm building"/>
   </a>
 </p>
 
@@ -17,7 +17,6 @@
 
 I'm a **B.Tech Mechatronics** student at **SRM Institute of Science and Technology** who likes owning the whole stack of a thing: the CAD, the stress check, the simulation, the firmware, and the app you hold in your hand to control it.
 
-- Right now: designing **WLB-1**, a wheel-legged biped (five-bar legs, CubeMars actuators, Jetson AGX Orin brain, MuJoCo sim)
 - Ship things across **Python, Swift, Kotlin and TypeScript**, from Jetson Nanos and ESP32s up to macOS and Android apps
 - Design and 3D-print my own enclosures, docks and mechanisms in Fusion
 - Lots of AI-assisted tooling: agents, MCP servers and dashboards around developer workflows
