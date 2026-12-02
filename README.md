@@ -58,6 +58,18 @@ I'm a **B.Tech Mechatronics** student at **SRM Institute of Science and Technolo
 
 <table>
   <tr>
+    <td colspan="3" valign="top">
+      <h3>🏷️ LabelProof · Smart India Hackathon (SIH26034)</h3>
+      Evidence-first <b>Legal Metrology label compliance</b>: a photo of a packaged product becomes a <b>PASS / FAIL / REVIEW</b> verdict, with the exact rule from the Legal Metrology (Packaged Commodities) Rules, 2011 cited and the pixels that prove it. It abstains rather than guessing.<br/>
+      <sub>Six-person team · I own the <b>legal rules engine</b>: rule packs, validators, applicability and the field vocabulary that turns statute into machine-checkable decisions. Private repo.</sub><br/><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+      <img src="https://img.shields.io/badge/OCR-444?style=flat-square"/>
+      <img src="https://img.shields.io/badge/SIH-2026-FF6F00?style=flat-square"/>
+    </td>
+  </tr>
+  <tr>
     <td width="33%" valign="top">
       <h3><a href="https://github.com/tadiPro250/agentline">📞 AgentLine</a></h3>
       A private phone line between you and your AI coding agent: Claude Code, Codex, Gemini CLI, Antigravity. Call it from anywhere; it calls you back.<br/><br/>
