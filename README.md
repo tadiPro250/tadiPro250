@@ -126,8 +126,8 @@ I'm a **B.Tech Mechatronics** student at **SRM Institute of Science and Technolo
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tadiPro250/tadiPro250/output/snake-dark.svg"/>
-    <img src="https://raw.githubusercontent.com/tadiPro250/tadiPro250/output/snake-light.svg" alt="Contribution snake"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tadiPro250/tadiPro250/refs/heads/output/snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/tadiPro250/tadiPro250/refs/heads/output/snake-light.svg" alt="Contribution snake"/>
   </picture>
 </p>
 
