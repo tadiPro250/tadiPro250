@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://premprateek.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=Building+a+wheel-legged+biped+robot;Jetson+%2B+RFID+%2B+face+verification+door+access;macOS+notch+apps+in+Swift;A+phone+line+to+your+AI+coding+agent;CAD+%E2%86%92+FEA+%E2%86%92+sim+%E2%86%92+firmware+%E2%86%92+app" alt="What I'm building"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=Building+a+wheel-legged+biped+robot;macOS+notch+apps+in+Swift;A+phone+line+to+your+AI+coding+agent;CAD+%E2%86%92+FEA+%E2%86%92+sim+%E2%86%92+firmware+%E2%86%92+app" alt="What I'm building"/>
   </a>
 </p>
 
@@ -58,46 +58,24 @@ I'm a **B.Tech Mechatronics** student at **SRM Institute of Science and Technolo
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3><a href="https://github.com/tadiPro250/agentline">📞 AgentLine</a></h3>
       A private phone line between you and your AI coding agent: Claude Code, Codex, Gemini CLI, Antigravity. Call it from anywhere; it calls you back.<br/><br/>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
       <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/>
       <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white"/>
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3><a href="https://github.com/tadiPro250/notchdeck">🎛️ NotchDeck</a></h3>
       Mission control for the MacBook notch: now playing with synced lyrics, widgets, a desktop dog, a vinyl lock screen, HUDs, tray and clipboard.<br/><br/>
       <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white"/>
       <img src="https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white"/>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/tadiPro250/doorcam">🚪 DoorCam</a></h3>
-      Secure door access on a Jetson Nano: RFID card + ArcFace face verification + a random liveness challenge, with an admin app and all-day recording.<br/><br/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Jetson%20Nano-76B900?style=flat-square&logo=nvidia&logoColor=white"/>
-    </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3><a href="https://github.com/tadiPro250/gh-pulse">📊 gh-pulse</a></h3>
       An interactive terminal dashboard for everything on GitHub that's waiting on you, with bring-your-own AI and coding agents.<br/><br/>
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
       <img src="https://img.shields.io/badge/CLI-24292f?style=flat-square&logo=gnubash&logoColor=white"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/tadiPro250/attendance-kiosk-jetson">🪪 Attendance Kiosk</a></h3>
-      Jetson Nano RFID attendance kiosk: local-first server, browser UI, RTC clock and one-shot setup scripts.<br/><br/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Jetson%20Nano-76B900?style=flat-square&logo=nvidia&logoColor=white"/>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/tadiPro250/LiftWise">🛗 LiftWise</a></h3>
-      Predicts which floor will get an elevator rush, when and how hard, from class occupancy, timetables and past traffic, then drives a live dashboard.<br/><br/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
     </td>
   </tr>
 </table>
