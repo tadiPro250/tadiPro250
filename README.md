@@ -100,6 +100,11 @@ I'm a **B.Tech Mechatronics** student at **SRM Institute of Science and Technolo
 
 ## Get in touch
 
-Open to robotics, embedded and app-dev collaborations, internships and hackathons. The quickest way to reach me is through my [portfolio](https://premprateek.vercel.app).
+Open to robotics, embedded and app-dev collaborations, internships and hackathons. Reach me on LinkedIn or through my portfolio.
+
+<p>
+  <a href="https://www.linkedin.com/in/prateek-pptx/"><img src="https://img.shields.io/badge/LinkedIn-prateek--pptx-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://premprateek.vercel.app"><img src="https://img.shields.io/badge/Portfolio-premprateek.vercel.app-1f6feb?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=110&section=footer" width="100%" alt=""/>
