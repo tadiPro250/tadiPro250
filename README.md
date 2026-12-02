@@ -37,7 +37,6 @@ I'm a **B.Tech Mechatronics** student at **SRM Institute of Science and Technolo
   <img src="https://img.shields.io/badge/FEA-6E40C9?style=flat-square&logoColor=white" alt="FEA"/>
   <img src="https://img.shields.io/badge/CAN%20bus-444?style=flat-square&logoColor=white" alt="CAN bus"/>
   <img src="https://img.shields.io/badge/3D%20printing-F7A41D?style=flat-square&logo=prusa3d&logoColor=white" alt="3D printing"/>
-  <img src="https://img.shields.io/badge/WLED-0C0C0C?style=flat-square&logoColor=white" alt="WLED"/>
 </p>
 
 ## Featured projects
