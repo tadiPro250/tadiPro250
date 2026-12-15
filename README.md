@@ -2,13 +2,13 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=190&section=header&text=Prem%20Prateek%20Tadinada&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Mechatronics%20%C2%B7%20Robotics%20%C2%B7%20Apps%20that%20talk%20to%20hardware&descAlignY=58&descSize=16" width="100%" alt="Prem Prateek Tadinada"/>
 
 <p align="center">
-  <a href="https://premprateek.vercel.app">
+  <a href="https://premprateek.tadinada.com">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=macOS+notch+apps+in+Swift;A+phone+line+to+your+AI+coding+agent;CAD+%E2%86%92+FEA+%E2%86%92+sim+%E2%86%92+firmware+%E2%86%92+app" alt="What I'm building"/>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://premprateek.vercel.app"><img src="https://img.shields.io/badge/Portfolio-premprateek.vercel.app-1f6feb?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://premprateek.tadinada.com"><img src="https://img.shields.io/badge/Portfolio-premprateek.tadinada.com-1f6feb?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/prateek-pptx/"><img src="https://img.shields.io/badge/LinkedIn-prateek--pptx-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
@@ -103,7 +103,7 @@ Open to robotics, embedded and app-dev collaborations, internships and hackathon
 
 <p>
   <a href="https://www.linkedin.com/in/prateek-pptx/"><img src="https://img.shields.io/badge/LinkedIn-prateek--pptx-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://premprateek.vercel.app"><img src="https://img.shields.io/badge/Portfolio-premprateek.vercel.app-1f6feb?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://premprateek.tadinada.com"><img src="https://img.shields.io/badge/Portfolio-premprateek.tadinada.com-1f6feb?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Portfolio"/></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=110&section=footer" width="100%" alt=""/>
