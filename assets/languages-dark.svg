@@ -3,21 +3,21 @@
 <text x="22" y="34" font-size="16" font-weight="600" fill="#58a6ff">Most used languages</text>
 <clipPath id="c"><rect x="22" y="50" width="396" height="10" rx="5"/></clipPath>
 <rect x="22" y="50" width="396" height="10" rx="5" fill="#21262d"/>
-<g clip-path="url(#c)"><rect x="22.00" y="50" width="141.73" height="10" fill="#F05138"/><rect x="163.73" y="50" width="109.79" height="10" fill="#3572A5"/><rect x="273.51" y="50" width="68.89" height="10" fill="#3178c6"/><rect x="342.40" y="50" width="48.01" height="10" fill="#f1e05a"/><rect x="390.41" y="50" width="21.10" height="10" fill="#A97BFF"/><rect x="411.50" y="50" width="4.41" height="10" fill="#e34c26"/><rect x="415.91" y="50" width="1.68" height="10" fill="#663399"/><rect x="417.59" y="50" width="1.00" height="10" fill="#f34b7d"/></g>
+<g clip-path="url(#c)"><rect x="22.00" y="50" width="122.70" height="10" fill="#F05138"/><rect x="144.70" y="50" width="98.89" height="10" fill="#3572A5"/><rect x="243.59" y="50" width="58.95" height="10" fill="#3178c6"/><rect x="302.54" y="50" width="43.26" height="10" fill="#00B4AB"/><rect x="345.80" y="50" width="41.08" height="10" fill="#f1e05a"/><rect x="386.88" y="50" width="20.65" height="10" fill="#A97BFF"/><rect x="407.53" y="50" width="6.70" height="10" fill="#336790"/><rect x="414.23" y="50" width="3.77" height="10" fill="#e34c26"/></g>
 <circle cx="27" cy="88" r="5" fill="#F05138"/>
-<text x="38" y="92" font-size="12" fill="#c9d1d9">Swift <tspan fill="#8b949e">35.8%</tspan></text>
+<text x="38" y="92" font-size="12" fill="#c9d1d9">Swift <tspan fill="#8b949e">31.0%</tspan></text>
 <circle cx="237" cy="88" r="5" fill="#3572A5"/>
-<text x="248" y="92" font-size="12" fill="#c9d1d9">Python <tspan fill="#8b949e">27.7%</tspan></text>
+<text x="248" y="92" font-size="12" fill="#c9d1d9">Python <tspan fill="#8b949e">25.0%</tspan></text>
 <circle cx="27" cy="114" r="5" fill="#3178c6"/>
-<text x="38" y="118" font-size="12" fill="#c9d1d9">TypeScript <tspan fill="#8b949e">17.4%</tspan></text>
-<circle cx="237" cy="114" r="5" fill="#f1e05a"/>
-<text x="248" y="118" font-size="12" fill="#c9d1d9">JavaScript <tspan fill="#8b949e">12.1%</tspan></text>
-<circle cx="27" cy="140" r="5" fill="#A97BFF"/>
-<text x="38" y="144" font-size="12" fill="#c9d1d9">Kotlin <tspan fill="#8b949e">5.3%</tspan></text>
-<circle cx="237" cy="140" r="5" fill="#e34c26"/>
-<text x="248" y="144" font-size="12" fill="#c9d1d9">HTML <tspan fill="#8b949e">1.1%</tspan></text>
-<circle cx="27" cy="166" r="5" fill="#663399"/>
-<text x="38" y="170" font-size="12" fill="#c9d1d9">CSS <tspan fill="#8b949e">0.4%</tspan></text>
-<circle cx="237" cy="166" r="5" fill="#f34b7d"/>
-<text x="248" y="170" font-size="12" fill="#c9d1d9">C++ <tspan fill="#8b949e">0.1%</tspan></text>
+<text x="38" y="118" font-size="12" fill="#c9d1d9">TypeScript <tspan fill="#8b949e">14.9%</tspan></text>
+<circle cx="237" cy="114" r="5" fill="#00B4AB"/>
+<text x="248" y="118" font-size="12" fill="#c9d1d9">Dart <tspan fill="#8b949e">10.9%</tspan></text>
+<circle cx="27" cy="140" r="5" fill="#f1e05a"/>
+<text x="38" y="144" font-size="12" fill="#c9d1d9">JavaScript <tspan fill="#8b949e">10.4%</tspan></text>
+<circle cx="237" cy="140" r="5" fill="#A97BFF"/>
+<text x="248" y="144" font-size="12" fill="#c9d1d9">Kotlin <tspan fill="#8b949e">5.2%</tspan></text>
+<circle cx="27" cy="166" r="5" fill="#336790"/>
+<text x="38" y="170" font-size="12" fill="#c9d1d9">PLpgSQL <tspan fill="#8b949e">1.7%</tspan></text>
+<circle cx="237" cy="166" r="5" fill="#e34c26"/>
+<text x="248" y="170" font-size="12" fill="#c9d1d9">HTML <tspan fill="#8b949e">1.0%</tspan></text>
 </svg>
